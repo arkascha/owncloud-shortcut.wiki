@@ -18,12 +18,18 @@ Let's assume this is your situation:
 Then you should setup a request redirection such that all requests to https://dom.site/s/<16-character-share-token> are redirected to https://public.really-long-domain.site/cloudservice/index.php/s/<16-character-share-token>. Note that the <16-character-share-token> here obviously stands for the 6 character wide share token created by owncloud. It is dynamic, but has a fixed length of 16 characters and consists only of digits and lower and uppercase normal letters. It is not part of the redirection rule, but it has to stay part of the request URL during the redirection. 
 
 ### Examples: 
-#### Using a "rewrite rule" in the Apache http server: 
+#### Using a "rewrite rule" based on the rewriting module for the Apache http server: 
 ```
 RewriteEngine on
 //...
 RewriteRule /s/(.*)$ https://public.really-long-domain.site/cloudservice/index.php/s/$1 [L,R=301]
 ```
+
+#### Using a "redirection rule" based on the alias module for the Apache http server: 
+```
+Redirect /s/ https://public.really-long-domain.site/cloudservice/index.php/s/
+```
+
 
 ## Shortcut section on the admin page
 In the "admin" page of the owncloud web frontend is a separate section for the app. It is titled "Shortcut" and also shown in the admins page navigation on the left hand side. 
