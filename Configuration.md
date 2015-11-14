@@ -22,7 +22,7 @@ Then you should setup a request redirection such that all requests to https://do
 ```
 RewriteEngine on
 //...
-RewriteRule /s/(.*)$ https://public.really-long-domain.site/cloudservice/index.php/s/$s [L,R=301]
+RewriteRule /s/(.*)$ https://public.really-long-domain.site/cloudservice/index.php/s/$1 [L,R=301]
 ```
 
 ## Shortcut section on the admin page
