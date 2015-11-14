@@ -30,7 +30,7 @@ RewriteRule /s/(.*)$ https://public.really-long-domain.site/cloudservice/index.p
 Redirect /s/ https://public.really-long-domain.site/cloudservice/index.php/s/
 ```
 
-#### Using a rewrite rule in nginx:: 
+#### Using a rewrite rule in nginx:
 ```
 server {
 	listen 80;
