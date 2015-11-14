@@ -5,6 +5,7 @@ The Shortcut app is a pragmatic url shortener for people who know what a rewrite
 ## Index: 
  - [Introduction](Home)
  - [Installation](Installation)
+ - [Configuration](Configuration)
  - [Usage](Usage)
  - [Disclaimer](Disclaimer)
  - [Questions & Answers](Q&A)
