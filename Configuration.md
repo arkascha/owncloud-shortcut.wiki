@@ -30,7 +30,14 @@ RewriteRule /s/(.*)$ https://public.really-long-domain.site/cloudservice/index.p
 Redirect /s/ https://public.really-long-domain.site/cloudservice/index.php/s/
 ```
 
-
+#### Using a rewrite rule in nginx:: 
+```
+server {
+	listen 80;
+	server_name dom.site;
+        rewrite ^/s/(.*)$ https://public.really-long-domain.site/cloudservice/index.php/s/ permanent
+}
+```
 ## Shortcut section on the admin page
 In the "admin" page of the owncloud web frontend is a separate section for the app. It is titled "Shortcut" and also shown in the admins page navigation on the left hand side. 
 
